@@ -1,12 +1,12 @@
-**Talking to Twitch**
+### Talking to Twitch
 - [Getting Started](./Home)
 - [Blueprint Connections](./Blueprint-Connections)
 - [C++ Connections](./CPP-Connections)
 
-**Reference Pages**
+### Reference Pages
 - [Authentication Modes](./Authentication-Modes)
 - [EventSub Reference](./API-Eventsub)
 - [API Reference](./API-Twitch)
 
-**Examples**
+### Examples
 - [Blueprint Examples](./Blueprint-Examples)
