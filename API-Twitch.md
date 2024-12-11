@@ -134,7 +134,7 @@ Twitch->API->Users->GetUsers(
 | Parameter    | Type        | Example Value   |
 | ------------ | ----------- | --------------- |
 | ChannelIDs   | FString[]   | ["12345678"]    |
-| ChannelNames | FString[]   | ["TTimeGaming"] |
+| ChannelNames | FString[]   | ["TTimeGaming_"] |
 
 **[Notification Data](https://dev.twitch.tv/docs/api/reference/#get-users)**  
 | Argument                | Type        |

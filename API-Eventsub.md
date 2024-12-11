@@ -112,7 +112,7 @@ Twitch->EventSub->OnChatMessage(
 **Input Parameters**
 | Parameter   | Type    | Example Value |
 | ----------- | ------- | ------------- |
-| ChannelName | FString | "TTimeGaming" |
+| ChannelName | FString | "TTimeGaming_" |
 
 **Notification Data**
 | Argument                        | Type       |
@@ -184,7 +184,7 @@ Twitch->EventSub->OnChatCommand(
 **Input Parameters**
 | Parameter   | Type    | Example Value |
 | ----------- | ------- | ------------- |
-| ChannelName | FString | "TTimeGaming" |
+| ChannelName | FString | "TTimeGaming_" |
 
 **Notification Data**
 | Argument                        | Type       |
