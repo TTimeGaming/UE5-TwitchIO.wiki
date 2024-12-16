@@ -7,7 +7,7 @@ To ensure that everything works as intended with TwitchIO, there are three disti
 - [Authenticating with Twitch](#authenticating-with-twitch)
 - [Connecting to Twitch](#connecting-to-twitch)
 
-These must be implemented in the order states above to ensure connection works as intended.
+These must be implemented in the order stated above to ensure connection works as intended.
 
 To terminate a connection with Twitch, see below:
 - [Disconnecting from Twitch](#disconnecting-from-twitch)
