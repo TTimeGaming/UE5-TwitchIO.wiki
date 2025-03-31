@@ -50,6 +50,7 @@
 - **[Other Events](#other-events)**
     - [Follow](#follow)
     - [Cheer Bits](#cheer-bits)
+    - [Channel Bits Use](#channel-bits-use)
 
 ## Stream Events
 
@@ -1257,3 +1258,48 @@ None
 | message                | FString |
 | bits                   | int     |
 | is_anonymous           | bool    |
+
+### Channel Bits Use
+![Node](./assets/events/channel_bits_use.png "Node")
+```cpp
+Twitch->EventSub->OnChannelBitsUse(
+    const TFunction<void(const FChannelBitsUse& Notification)>& OnReceived,
+    const TFunction<void()>& OnEstablished,
+    const TFunction<void(const FString& Error)>& OnFailed
+);
+```
+
+**Input Parameters**  
+None
+
+**Notification Data**
+| Argument               | Type    |
+| ---------------------- | ------- |
+| broadcaster_user_id    | FString |
+| broadcaster_user_name  | FString |
+| broadcaster_user_login | FString |
+| user_id                | FString |
+| user_name              | FString |
+| user_login             | FString |
+| bits                   | int     |
+| type                   | FString |
+| message                | *object[]* |
+| text                   | FString |
+| fragments              | *object[]* |
+| text                   | FString |
+| type                   | FString |
+| emote                  | *object* |
+| id                     | FString |
+| emote_set_id           | FString |
+| owner_id               | FString |
+| format                 | FString[] |
+| cheermote              | *object* |
+| prefix                 | FString |
+| bits                   | int     |
+| tier                   | int     |
+| power_up               | *object* |
+| type                   | FString |
+| emote                  | *object* |
+| id                     | FString |
+| name                   | FString |
+| message_effect_id      | FString |
