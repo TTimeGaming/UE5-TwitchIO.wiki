@@ -154,7 +154,7 @@ void AMyTestActor::BeginPlay()
                     // Triggered if connection to Twitch succeeds
                     const TSharedPtr<TwitchIO::FTwitchManager> Twitch = WeakTwitch.Pin();
                     Twitch->API->Chat->SendChatMessage(
-                        TwitchIO::EChatSender::Broadcaster, Broadcaster.id, TEXT("Hello from Unreal!"),
+                        TwitchIO::EChatSender::Chatter, Chatter.id, TEXT("Hello from Unreal!"),
                         [](const FSendChatMessageResult& Result) -> void {
                             // Triggered if a chat message is sent to chat
                         },
