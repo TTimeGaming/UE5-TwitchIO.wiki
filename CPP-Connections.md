@@ -117,7 +117,10 @@ An additional tool that exists in the `TwitchManager` class is the `HasValidAuth
 
 Once the authentication has completed, you can connect to Twitch. This should be invoked once authentication has been completed to ensure that all tokens are cached before attempting to connect to Twitch.
 
-In the below example, the `BroadcasterData` supplied in the `Connect` callback is used to send a welcome message to Twitch once connected.
+In the below example, the `ChatterData` supplied in the `Connect` callback is used to send a welcome message to Twitch once connected.
+
+> [!WARNING]
+> In the below example, only Chat is authenticated. As such, the `BroadcasterData` supplied in the `Connect` callback will not contain any information, and we must utilise both the `ChatterData` and `ChatSender::Chatter` to send our message.
 
 ```cpp
 // MyTestActor.cpp
