@@ -170,6 +170,7 @@ Twitch->EventSub->OnChatMessage(
 | &emsp;set_id                    | FString    |
 | &emsp;id                        | FString    |
 | &emsp;info                      | FString    |
+| is_source_only                  | bool       |
 
 ### Chat Command
 ![Node](./assets/events/chat_command.png "Node")
