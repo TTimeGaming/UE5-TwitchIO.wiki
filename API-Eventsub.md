@@ -247,6 +247,7 @@ Twitch->EventSub->OnChatCommand(
 | &emsp;set_id                    | FString    |
 | &emsp;id                        | FString    |
 | &emsp;info                      | FString    |
+| is_source_only                  | bool       |
 
 ### Whisper Message
 ![Node](./assets/events/whisper_message.png "Node")
